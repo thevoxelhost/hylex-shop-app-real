@@ -18,7 +18,7 @@ android {
         buildConfigField(
             "String",
             "GATEWAY_URL",
-            "\"https://YOUR-APP.onrender.com/\""
+            "\"https://hylex-shop-app-real.onrender.com/\""
         )
     }
 
