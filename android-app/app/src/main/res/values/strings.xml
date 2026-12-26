@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HYLEX</string>
+    <string name="action_reload">Reload</string>
+    <string name="action_pay">Pay</string>
+    <string name="action_store">Store</string>
+</resources>

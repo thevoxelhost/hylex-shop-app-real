@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@layer base {
+  html { background:#121212; color:#fff; font-family:ui-sans-serif,system-ui,sans-serif; }
+  button:not(:disabled) { cursor:pointer; }
+}
+@utility card { border:1px solid #2a2a2a; background:#181818; border-radius:1rem; padding:1.25rem; }
+@utility field { width:100%; border:1px solid #333; background:#121212; border-radius:.75rem; padding:.7rem .85rem; font-size:.9rem; }
+@utility btn { background:#fff; color:#121212; border-radius:.75rem; padding:.7rem 1rem; font-size:.875rem; font-weight:600; }
+@utility btn-dim { border:1px solid #3a3a3a; background:#222; border-radius:.75rem; padding:.5rem .8rem; font-size:.8rem; }

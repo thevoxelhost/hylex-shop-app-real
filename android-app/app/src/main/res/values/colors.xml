@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hylex_bg">#121212</color>
+    <color name="hylex_surface">#1E1E1E</color>
+    <color name="hylex_border">#2A2A2A</color>
+    <color name="white">#FFFFFF</color>
+</resources>
